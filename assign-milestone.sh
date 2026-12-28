@@ -379,6 +379,7 @@ assign_milestone() {
 # ==============
 
 main() {
+  echo "::warning::issue-milestoner is deprecated and will be archived on 2027-03-31. See https://github.com/davidizzy/issue-milestoner#readme"
   validate_inputs
 
   local issue_data

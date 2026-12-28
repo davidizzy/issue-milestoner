@@ -2,6 +2,11 @@
 
 # Issue Milestoner
 
+> [!WARNING]
+> **Deprecated.** This repository will be archived on 2027-03-31 and will get no further updates.
+> Published versions remain available. Use the [inline workflow step](#do-you-even-need-this) instead.
+> To filter by issue type, use `if: github.event.issue.type.name == 'Bug'`.
+
 A GitHub Action that automatically assigns issues to a milestone, gated by GitHub
 **issue type** or **label**. It's most useful for organization repositories using
 GitHub issue types, and for sharing one milestone-automation step across many
