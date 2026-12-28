@@ -1,6 +1,20 @@
 <!-- markdownlint-disable -->
 # Changelog
 
+## [2.1.0](https://github.com/davidizzy/issue-milestoner/compare/v2.0.0...v2.1.0) (2026-12-28)
+
+
+### Features
+
+* deprecate issue-milestoner ([13cd06e](https://github.com/davidizzy/issue-milestoner/commit/13cd06e263cc6a4fbe42337d4dc80b6b6c6d4b6f))
+
+
+### Miscellaneous
+
+* **actions:** bump actions/checkout from 6.0.3 to 7.0.0 ([#38](https://github.com/davidizzy/issue-milestoner/issues/38)) ([4ae64b2](https://github.com/davidizzy/issue-milestoner/commit/4ae64b29e48cd74619b7523824365906394261f4))
+* **actions:** bump actions/checkout from 7.0.0 to 7.0.1 ([#40](https://github.com/davidizzy/issue-milestoner/issues/40)) ([850d5da](https://github.com/davidizzy/issue-milestoner/commit/850d5da6a363f9a8dfbca0afc44d09ed0818edac))
+* **actions:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#43](https://github.com/davidizzy/issue-milestoner/issues/43)) ([a163959](https://github.com/davidizzy/issue-milestoner/commit/a163959fa9386f883b39c3aa1f1b40e8313d22eb))
+
 ## [2.0.0](https://github.com/davidizzy/issue-milestoner/compare/v1.1.3...v2.0.0) (2026-06-15)
 
 
